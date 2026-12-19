@@ -21,3 +21,7 @@ print("Prix moyen des articles :", round(moyenne_fcfa, 2), "FCFA")
 # Prix minimum et maximum
 print("Prix minimum :", np.min(prix_fcfa), "FCFA")
 print("Prix maximum :", np.max(prix_fcfa), "FCFA")
+
+# Affichage du nombre d'articles
+nombre_articles = len(prix_fcfa)
+print("Nombre d'articles :", nombre_articles)
