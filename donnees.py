@@ -29,3 +29,10 @@ print("Nombre d'articles :", nombre_articles)
 # Calcul du prix moyen
 moyenne_fcfa = np.mean(prix_fcfa)
 print("Prix moyen :", moyenne_fcfa, "FCFA")
+
+# Affichage du prix minimum et maximum
+prix_min = np.min(prix_fcfa)
+prix_max = np.max(prix_fcfa)
+
+print("Prix minimum :", prix_min, "FCFA")
+print("Prix maximum :", prix_max, "FCFA")
