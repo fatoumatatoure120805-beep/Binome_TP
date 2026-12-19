@@ -33,3 +33,10 @@ print("\nSomme totale en FCFA :", np.sum(prix_fcfa))
 print("Somme totale en Euros :", np.round(np.sum(prix_euros), 2))
 
 print("\n========== FIN DU PROGRAMME ==========")
+
+
+# Conversion FCFA en Euros
+prix_euros = np.round(prix_fcfa / 655.957, 2)
+
+print("Prix en FCFA :", prix_fcfa)
+print("Prix en Euros :", prix_euros)
