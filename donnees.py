@@ -36,3 +36,8 @@ prix_max = np.max(prix_fcfa)
 
 print("Prix minimum :", prix_min, "FCFA")
 print("Prix maximum :", prix_max, "FCFA")
+
+
+# Calcul du nombre total des articles
+total_articles = np.size(prix_fcfa)
+print("Total des articles dans le panier :", total_articles)
