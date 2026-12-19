@@ -25,3 +25,7 @@ print("Prix maximum :", np.max(prix_fcfa), "FCFA")
 # Affichage du nombre d'articles
 nombre_articles = len(prix_fcfa)
 print("Nombre d'articles :", nombre_articles)
+
+# Calcul du prix moyen
+moyenne_fcfa = np.mean(prix_fcfa)
+print("Prix moyen :", moyenne_fcfa, "FCFA")
