@@ -35,8 +35,37 @@ print("Somme totale en Euros :", np.round(np.sum(prix_euros), 2))
 print("\n========== FIN DU PROGRAMME ==========")
 
 
-# Conversion FCFA en Euros
-prix_euros = np.round(prix_fcfa / 655.957, 2)
+print("\n========== ECART DES PRIX ==========")
 
-print("Prix en FCFA :", prix_fcfa)
-print("Prix en Euros :", prix_euros)
+
+print("\n========== REPARTITION DES PRIX ==========")
+
+
+#Ajout de la repartition des prix
+print("Nombre de prix supérieurs à 10 000 FCFA :", np.sum(prix_fcfa > 10000))
+print("Nombre de prix inférieurs ou égaux à 10 000 FCFA :", np.sum(prix_fcfa <= 10000))
+#Ajout du calcul des ecarts de prix
+print("Ecart maximum et minimum en FCFA :", np.max(prix_fcfa) - np.min(prix_fcfa))
+print("Ecart maximum et minimum en Euros :", np.round(np.max(prix_euros) - np.min(prix_euros), 2))
+
+#Ajout des statistiques avancees
+print("\n========== ANALYSE STATISTIQUE ==========")
+
+print("Mediane des prix en FCFA :", np.median(prix_fcfa))
+print("Mediane des prix en Euros :", np.median(prix_euros))
+
+print("Ecart-type en FCFA :", np.round(np.std(prix_fcfa), 2))
+print("Ecart-type en Euros :", np.round(np.std(prix_euros), 2))
+
+#Ajout du classement des prix
+print("\n========== CLASSEMENT DES PRIX ==========")
+
+print("Prix en FCFA classes par ordre croissant :")
+print(np.sort(prix_fcfa))
+
+print("Prix en Euros classes par ordre croissant :")
+print(np.sort(prix_euros))
+
+print("\nNombre de prix differents :", len(np.unique(prix_fcfa)))
+
+#
